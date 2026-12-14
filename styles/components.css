@@ -1,3 +1,31 @@
+/* Announcement Banner */
+.announcement-banner {
+    background: var(--light-gray);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.6rem 0;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.announcement-banner a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.announcement-banner a:hover {
+    color: var(--primary-dark);
+}
+
+:root[data-theme='dark'] .announcement-banner a {
+    color: #60a5fa;
+}
+
+:root[data-theme='dark'] .announcement-banner a:hover {
+    color: #93c5fd;
+}
+
 /* Navigation */
 nav {
     background: var(--background-color);
